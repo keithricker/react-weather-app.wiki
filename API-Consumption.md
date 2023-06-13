@@ -57,23 +57,32 @@ With the data parsed in to days of the week, then time of day, the last step in 
 
 The object that is ultimately returned from this process (the function is named "**getWeatherData**"):
 
-{
-  forecast: {
-    monday: {
-      day: [weather conditions for that day],
-      evening: [weather conditions for that evening],
+    {
+      forecast: {
+        monday: {
+            day: { 
+              temperature, 
+              shortForecast, 
+              detailedForecast, 
+              isDaytime, 
+              probabilityOfPreciptitation,
+              relativeHumidity,
+              windDirection,
+              windSpeed,
+            }
+            evening: [weather conditions for that evening],
+        }
+        // And so on for each of the other days ...
+        tuesday: {},
+        wednesday: {}
+        thursday: {}
+        friday: {}
+        saturday: {}
+      },
+      getCurrentConditions,
+      getHourly,
+      getCounty,
     }
-    // And so on for each of the other days ...
-    tuesday: {},
-    wednesday: {}
-    thursday: {}
-    friday: {}
-    saturday: {}
-  },
-  getCurrentConditions,
-  getHourly,
-  getCounty,
-}
 
 
 
