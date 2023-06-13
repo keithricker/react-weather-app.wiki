@@ -10,5 +10,5 @@ It makes use of 3 separate AIP endpoints for geolocation and weather data based 
 
 Current conditions will automatically be displayed based on the user's location (provided the user allows it).
 
-**Future Roadmap:** A vacation planning app (Be alerted instantly when weather conditions are favorable at the closest location). Intelligent trip planning based on forecasted weather conditions. Sky's the limit.
+**Future Roadmap:** This will eventually evolve in to a weather-dependent vacation planner.
 
