@@ -10,7 +10,7 @@ Because the Census Bureau Geolocator doesn't explicitly set an allowall Cors pol
 
 https://node-apis.herokuapp.com/geocoding-api
 
-By default, when the app opens, it attempts to retrieve conditions based on the user's location automatically. It does so by using window's [geolocation via navigator](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation/getCurrentPosition). If it successfully retrieves the user's coordinates, sends those along to the National Weather Service API to retrieve weather data. 
+By default, when the app opens, it attempts to retrieve conditions based on the user's location automatically. It does so by using window's [geolocation via navigator](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation/getCurrentPosition). If it successfully retrieves the user's coordinates, it sends those along to the National Weather Service API to retrieve weather data. 
 
 All of the API-related code resides in /src/weather-api/weather-api.tsx. This is the function used for automatic fetching of weather data based on auto-detection of user's coordinates. 
 
