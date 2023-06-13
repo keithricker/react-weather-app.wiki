@@ -34,7 +34,7 @@ All of the API-related code resides in /src/weather-api/weather-api.tsx. This is
       })
     }
 
-Getting weather data from the National weather service is a two-step process. 1. You call the url (above), with coordinates as the last portion: https://api.weather.gov/points/[latitude],[longitude]. This returns an object containing the "real" endpoint. This resides on the returned object's **properties.forecast.** This will be the "real" endpoint. 
+Getting weather data from the National weather service is a two-step process. 1. You call the url (above), with coordinates as the last portion: https://api.weather.gov/points/[latitude],[longitude]. This returns an object containing the "real" endpoint, which resides on the returned object's **properties.forecast.** 
 
 Making another call to this endpoint should return this:
 
@@ -44,7 +44,8 @@ Making another call to this endpoint should return this:
       }
     }
 
-From there the weather periods are formatted in to an object that presents the data in an easy-to-grasp way: As an object with keys for each day of the week, each with a day and evening property that displays by-the-hour results for that period. The best way to represent the output is to show it in the debugger. The goal was to make the data easy to view and digest, and this is very logically laid-out.
+From there the weather periods are formatted in to an object that presents the data in an easy-to-grasp way: As an object with keys for each day of the week, each with a day and evening property that up-to-the-hour results for that period. The best way to represent the output is to show it in the debugger. The goal was to make the data easy to view and digest, and this is very logically laid-out: **Day of week / Time of Day**
+<br />
 
 <img src="https://i.ibb.co/nMyWs0D/weatherdata1.png" width="70%" />
 
