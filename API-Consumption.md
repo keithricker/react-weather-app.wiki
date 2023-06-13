@@ -51,6 +51,7 @@ From there the weather periods are formatted in to an object that presents the d
 With the data parsed in to days of the week, then time of day, the last step in the process is to add some additional methods to make it even more useful before passing it along to be consumed by the rest of the application. The following methods are added:
 
 **getExtended:** A function that accepts _the the number of days_ as an argument, and returns an extended forecast for those days.
+
 **hourly**: Returns weather conditions in hourly periods.
 
 
