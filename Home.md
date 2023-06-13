@@ -1,6 +1,6 @@
 ### Welcome to the Weather Balloon App Wiki.
 
-To give a brief history of the project, the base concept was originally developed to deliver real-time updates for a firm's clients based on data fetched from APIs. It has been tested in a number of incarnations, and does it's one job: Displaying dynamically-changing data derived from an API in a grid format.
+To give a brief history of the project, the base concept was originally developed as a customer portal for displaying real-time financial updates for a firm's clients, based on data fetched from APIs. It has does it's one job: Displaying dynamically-changing data derived from an API in a grid format. For use in my portfolio, it has been revamped as a display for weather data.
 
 It uses no outside packages or libraries other than development-only tools, and react.
 
