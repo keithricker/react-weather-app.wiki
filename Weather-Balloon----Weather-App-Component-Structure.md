@@ -7,5 +7,6 @@ Weather Balloon's display relies heavily on two main components (the ones that r
 
 <br />
 <br />
+<br />
 
 <img src="https://i.ibb.co/2hLrHLj/grid.png" width="70%" />
