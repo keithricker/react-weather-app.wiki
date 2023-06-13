@@ -53,7 +53,27 @@ With the data parsed in to days of the week, then time of day, the last step in 
 
 **getExtended:** A function that accepts _the the number of days_ as an argument, and returns an extended forecast for those days.
 
-**hourly**: Returns weather conditions in hourly periods.
+**getHourly**: Returns weather conditions in hourly periods.
+
+The object that is ultimately returned from this process (the function is named "**getWeatherData**"):
+
+{
+  forecast: {
+    monday: {
+      day: [weather conditions for that day],
+      evening: [weather conditions for that evening],
+    }
+    // And so on for each of the other days ...
+    tuesday: {},
+    wednesday: {}
+    thursday: {}
+    friday: {}
+    saturday: {}
+  },
+  getCurrentConditions,
+  getHourly,
+  getCounty,
+}
 
 
 
