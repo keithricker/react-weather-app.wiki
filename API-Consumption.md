@@ -34,7 +34,7 @@ All of the API-related code resides in **_/src/weather-api/weather-api.tsx_**. T
       })
     }
 
-Getting weather data from the National weather service is a two-step process. 1. You call the url (above), with coordinates as the last portion: https://api.weather.gov/points/[latitude],[longitude]. This returns an object containing the "real" endpoint, which resides on the returned object's **properties.forecast.** 
+Getting weather data from the National weather service is a two-step process. 1. You call the url (above), with coordinates as the last portion: `https://api.weather.gov/points/[latitude],[longitude]`. This returns an object containing the "real" endpoint, which resides on the returned object's **properties.forecast.** 
 
 Making another call to this endpoint should return this:
 
