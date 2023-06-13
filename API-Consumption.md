@@ -46,7 +46,7 @@ Making another call to this endpoint should return this:
 
 From there the weather periods are formatted in to an object that presents the data in an easy-to-grasp way: As an object with keys for each day of the week, each with a day and evening property containing up-to-the-hour results for that period. The best way to represent the output is to show it in the debugger. The goal was to make the data easy to view and digest, and this is very logically laid-out: 
 
-*Day of week / Time of Day*
+_**Day of week / Time of Day**_
 
 <br />
 
