@@ -46,7 +46,7 @@ Making another call to this endpoint should return this:
 
 From there the weather periods are formatted in to an object that presents the data in an easy-to-grasp way: As an object with keys for each day of the week, each with a day and evening property that displays by-the-hour results for that period. The best way to represent the output is to show it in the debugger. The goal was to make the data easy to view and digest, and this is very logically laid-out.
 
-<img src="https://i.ibb.co/c3ZqfXC/weatherdata1.png" width="70%" />
+<img src="https://i.ibb.co/nMyWs0D/weatherdata1.png" width="70%" />
 
 With the data parsed in to days of the week, then time of day, the last step in the process is to add some additional methods to make it even more useful before passing it along to be consumed by the rest of the application. The following methods are added:
 
