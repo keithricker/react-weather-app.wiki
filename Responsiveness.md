@@ -59,7 +59,8 @@ Programmatically, the responsive component function can be passed an object with
       screenLarge: 1200
     }
 
-Example: assuming the screen starts out at < 768px. Once it reaches 768, the event listener is fired, and the child component receives new props, triggering a re-render, allowing the component to adjust it's layout if needed. In addition, the "screen-small" class is added to the DOM, so CSS can be styled around these classes. This is nothing new, but I'm not aware of any third-party packages that offer that ability to re-render, so in combination with a library like React, it can be a pretty powerful tool.
+Example: assuming the screen starts out at < 768px. Once it reaches 768, the event listener is fired, and the child component receives new props, triggering a re-render, allowing the component to adjust it's layout if needed. In addition, the "screen-small" class is added to the DOM, so CSS can be styled around these classes. This is nothing new, but the ability to re-render on change of screen width can be useful. The downside of re-render overhead can be balanced against the fact that it would be an edge case where the user would be resizing their browser over and over; making this module an edge case in and of itself. So let's just call it "an exercise in what's possible."
+
 
 
 
